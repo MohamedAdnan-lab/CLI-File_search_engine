@@ -21,4 +21,4 @@ with open("test.txt", "r") as f:
                     flags=re.IGNORECASE
                 )
             print(highlight.rstrip())
-            
+        print(f"{count} word(s) were found")
