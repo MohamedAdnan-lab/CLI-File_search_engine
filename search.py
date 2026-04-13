@@ -8,4 +8,5 @@ if not search_word:
 
 count = 0
 with open("test.txt", "r") as f:
-    
+    for original_line in f:
+        lowercase_line = original_line.lower()
